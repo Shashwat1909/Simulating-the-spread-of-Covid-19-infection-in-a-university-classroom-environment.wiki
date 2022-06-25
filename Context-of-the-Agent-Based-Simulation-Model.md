@@ -1,5 +1,3 @@
-
-
 The model assumes that there are 18 individuals present in a university classroom. The classes are
 assumed to be functioning during all of the five weekdays. All individuals present in the classroom were
 considered to be belonging to the younger age group, since all of them are students. Since a fully
